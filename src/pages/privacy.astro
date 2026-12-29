@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../site.config';
+
+const updated = '2026-12-29';
+---
+<Base title="privacy" description="What personal data this site handles, why, and what your rights are." glow={false}>
+  <article class="article">
+    <div class="article__meta">
+      <span class="label">last updated <time datetime={updated}>{updated}</time></span>
+    </div>
+    <h1 class="article__title">Privacy</h1>
+    <div class="prose">
+      <p>This is a static personal site. It has no accounts, no comments, no ads and no analytics. This page explains the little personal data it does involve, as required by Article 13 of the GDPR.</p>
+
+      <h2>Who is responsible</h2>
+      <p>The data controller is {SITE.name}, based in Turin, Italy. You can write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+
+      <h2>When you visit the site</h2>
+      <p>Your browser sends technical data with every request: IP address, page requested, date and time, browser type. It is needed to deliver the pages and keep the site secure. The legal basis is my legitimate interest in running a working and secure site (Article 6(1)(f) GDPR).</p>
+      <p>The pages are delivered by bunny.net, a CDN based in Slovenia, from a server hosted by Hetzner in Germany. The CDN may use the location closest to you, which can be outside the EU if you are. Its request logs store anonymised IP addresses and are kept for 3 days.</p>
+
+      <h2>When you email me</h2>
+      <p>I receive your address and whatever you write, and I use them only to reply and to follow up on what you asked. The legal basis is my legitimate interest in answering you or, if you are writing about a possible collaboration, the steps taken at your request before a contract (Article 6(1)(b) and (f) GDPR). Writing to me is optional, but without your address I can't reply.</p>
+      <p>Messages pass through Forward Email, a forwarding service, and arrive in a Gmail mailbox provided by Google. Both may process data in the United States. Google LLC is certified under the EU-U.S. Data Privacy Framework.</p>
+      <p>I delete conversations within 12 months of the last message, unless a collaboration starts or the law requires me to keep them longer.</p>
+
+      <h2>Cookies and browser storage</h2>
+      <p>This site sets no cookies. If you use the light/dark switch, your choice is saved in your browser's local storage under the name <code>theme</code>. It stays on your device, is never sent to me, and you can remove it by clearing the site data. It is a technical preference, so it doesn't need consent.</p>
+      <p>Fonts and images are served from this domain. Links to GitHub and LinkedIn are plain links: those sites receive data only if you open them, under their own policies.</p>
+
+      <h2>Your rights</h2>
+      <p>You can ask me for access to your data, its correction or deletion, the restriction of its use, or a portable copy where applicable, and you can object to processing based on legitimate interest. Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a> and I'll reply within one month.</p>
+      <p>You can also lodge a complaint with the Italian data protection authority, the <a href="https://www.garanteprivacy.it">Garante per la protezione dei dati personali</a>, or with the authority of the EU country where you live.</p>
+      <p>Your data is not sold, and it is not used for profiling or automated decisions.</p>
+    </div>
+  </article>
+</Base>
